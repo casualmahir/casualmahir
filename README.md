@@ -2,7 +2,7 @@
 
 Learning Python → Data Science → ML → Deep Learning → LLMs/Agentic AI, following a self-built mobile-first roadmap to become job-ready by 2028.
 
-- 🔭 **Currently:** finished CS50P, planning CS50's AI course next
+- 🔭 **Currently:** finished CS50P, CS50AI. Now learning NumPy and pandas.
 - 📚 **Progress log:** [mobile-ai-roadmap](https://github.com/casualmahir/mobile-ai-roadmap)
 - 💻 **Code:** [CS50P-Codes](https://github.com/casualmahir/CS50P-Codes) · [Learning-Python-From-YouTube](https://github.com/casualmahir/Learning-Python-From-YouTube)
 - 📫 **Reach me:** [Email](mailto:farhanmahir576@gmail.com) or [LinkedIn](https://www.linkedin.com/in/farhan-mahir-aa602b3aa)
