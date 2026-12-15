@@ -2,7 +2,7 @@
 
 Learning Python → Data Science → ML → Deep Learning → LLMs/Agentic AI, following a self-built mobile-first roadmap to become job-ready by 2028.
 
-- 🔭 **Currently:** finished CS50P, CS50AI and Kaggle's Pandas course. Now learning data cleaning and visualization.
+- 🔭 **Currently:** finished CS50P, CS50AI and Kaggle's Pandas, Data Cleaning and Data Visualization courses. Next up: my first data project.
 - 📚 **Progress log:** [mobile-ai-roadmap](https://github.com/casualmahir/mobile-ai-roadmap)
 - 💻 **Code:** [CS50P-Codes](https://github.com/casualmahir/CS50P-Codes) · [Kaggle-Data-Science-Practice](https://github.com/casualmahir/Kaggle-Data-Science-Practice) · [Learning-Python-From-YouTube](https://github.com/casualmahir/Learning-Python-From-YouTube)
 - 📫 **Reach me:** [Email](mailto:farhanmahir576@gmail.com) or [LinkedIn](https://www.linkedin.com/in/farhan-mahir-aa602b3aa)
